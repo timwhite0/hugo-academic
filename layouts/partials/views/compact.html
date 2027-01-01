@@ -86,7 +86,9 @@
 
     {{ if $has_attachments }}
     <div class="btn-links">
-      {{ partial "page_links" (dict "page" $item "is_list" 1) }}
+      {{/* Leave out the DOI button in lists; it still appears on the item's own page. */}}
+      {{ $links := partial "page_links" (dict "page" $item "is_list" 1) }}
+      {{ $links | replaceRE `<a [^>]*href="https://doi\.org/[^>]*>\s*DOI\s*</a>` "" | safeHTML }}
     </div>
     {{ end }}
 
