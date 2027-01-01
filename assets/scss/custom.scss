@@ -17,3 +17,45 @@
 body.dark #profile .avatar {
   border-color: #fff;
 }
+
+// Rounded corners on the teaching and work experience boxes.
+.wg-accomplishments .card,
+.wg-experience .card {
+  border-radius: 12px;
+}
+
+// Rounded corners on the company logos.
+.wg-experience .card img {
+  border-radius: 8px;
+}
+
+// Dark mode: white teaching and work experience boxes, with dark text so they stay readable.
+body.dark .wg-accomplishments .card,
+body.dark .wg-experience .card {
+  background: #fff;
+
+  .text-muted,
+  .article-metadata {
+    color: rgba(0, 0, 0, 0.54) !important;
+  }
+}
+
+// Dark mode: white work experience timeline.
+body.dark .wg-experience .experience .m-2 .border,
+body.dark .wg-experience .experience .col.border-right {
+  border-color: #fff !important;
+}
+
+// Dark mode: white PDF, Cite, Code, DOI, etc. buttons, which fill in on hover.
+body.dark .btn-outline-primary.btn-page-header {
+  color: #fff;
+  border-color: #fff;
+
+  &:hover,
+  &:focus,
+  &:active {
+    color: #143d59 !important;
+    background-color: #fff !important;
+    border-color: #fff !important;
+  }
+}
