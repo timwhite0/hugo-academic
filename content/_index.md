@@ -95,15 +95,15 @@ sections:
           company: New York Mets
           company_logo: nym
           location: New York, NY
-          date_start: '2022-08-01'
-          date_end: '2022-11-01'
+          date_start: '2026-08-01'
+          date_end: '2026-11-01'
           description:
         - title: Intern, Data Science Summer Institute
           company: Lawrence Livermore National Laboratory
           company_logo: llnl
           location: Livermore, CA
-          date_start: '2022-05-01'
-          date_end: '2022-08-01'
+          date_start: '2026-05-01'
+          date_end: '2026-08-01'
           description:
         - title: Research Assistant, IPUMS International
           company: Minnesota Population Center
