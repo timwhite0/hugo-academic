@@ -8,3 +8,12 @@
     padding-bottom: 40px;
   }
 }
+
+// Thin border around the profile picture: black in light mode, white in dark mode.
+#profile .avatar {
+  border: 2px solid #000;
+}
+
+body.dark #profile .avatar {
+  border-color: #fff;
+}
