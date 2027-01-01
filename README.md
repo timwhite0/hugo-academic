@@ -19,8 +19,10 @@ git -C public switch main  # run inside the cloned folder
 ## Preview
 
 ```sh
-hugo server
+hugo server --renderToMemory
 ```
+
+Without `--renderToMemory`, the preview overwrites the built site in `public/`. Stop any plain `hugo server` before publishing.
 
 ## Publish
 
@@ -28,4 +30,4 @@ hugo server
 ./update.sh "Describe the change"
 ```
 
-This builds the site, then commits and pushes `public/` followed by the source.
+This builds the site, then commits and pushes `public/` followed by the source. It stops without publishing if it finds local preview pages in `public/`.
