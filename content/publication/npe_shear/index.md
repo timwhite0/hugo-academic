@@ -33,7 +33,7 @@ featured: false
 # Custom links (uncomment lines below)
 # links:
 
-url_pdf: 'https://arxiv.org/abs/2607.09867'
+url_pdf: 'https://arxiv.org/pdf/2607.09867'
 url_code: 'https://github.com/prob-ml/blissWL'
 url_dataset: ''
 url_poster: ''
