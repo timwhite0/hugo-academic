@@ -12,7 +12,7 @@ authors:
   - LSST Dark Energy Science Collaboration
 
 date: '2026-07-10'
-doi: 'https://doi.org/10.48550/arXiv.2607.09867'
+doi: '10.48550/arXiv.2607.09867'
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
