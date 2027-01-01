@@ -1,0 +1,10 @@
+// Tighter spacing between home page sections (the theme default is 110px).
+.home-section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+
+  @media (max-width: 767.98px) {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
