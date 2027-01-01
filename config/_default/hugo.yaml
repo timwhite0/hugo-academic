@@ -39,6 +39,11 @@ imaging:
   quality: 75
   anchor: smart
 timeout: 600000
+# Hide the Twitter, Facebook, etc. share icons on all pages.
+cascade:
+  params:
+    share: false
+
 taxonomies:
   tag: tags
   category: categories
