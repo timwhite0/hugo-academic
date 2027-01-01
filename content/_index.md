@@ -66,7 +66,7 @@ sections:
           description: ''
           organization: Department of Statistics, University of Michigan
           organization_url: ''
-          title: STATS 306 - Introduction to Statistical Computing
+          title: DATASCI 306 - Introduction to Statistical Computing
           url: ''
         - certificate_url: ''
           date_end: '2022-12-01'
