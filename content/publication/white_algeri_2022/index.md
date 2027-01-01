@@ -27,7 +27,7 @@ featured: false
 
 # Custom links (uncomment lines below)
 links:
-- name: R Shiny
+- name: App
   url: https://falsepositives.shinyapps.io/calculator
 
 url_pdf: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281153'
